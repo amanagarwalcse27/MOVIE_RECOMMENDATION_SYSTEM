@@ -1,0 +1,10 @@
+streamlit==1.27.0  
+pandas==2.1.0
+requests==2.31.0
+
+
+#streamlit → app chalane ke liye
+
+#pandas → movies.pkl aur dataframe handling ke liye
+
+#requests → OMDb API se posters fetch karne ke liye

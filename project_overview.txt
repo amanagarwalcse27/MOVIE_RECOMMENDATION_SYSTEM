@@ -1,0 +1,96 @@
+Movie Recommendation System (Bag of Words) – Project Overview
+Objective / Aim:
+
+User ko unke interest ke hisaab se movies recommend karna using ML algorithms.
+Text-based similarity (overview, genre, keywords) use karke personalized suggestions dena.
+
+Example: Agar user ne “Inception” dekha, system recommend karega “Interstellar”, “The Prestige”, etc.
+
+Use Case / Why It’s Useful:
+
+Streaming platforms me personalized suggestions dena.
+Users ka experience improve karna aur engagement increase karna.
+Large movie datasets me relevant movies quickly identify karna.
+
+
+
+Tools and Technologies Used:
+Programming Language: Python
+
+Libraries or Modules
+1.pandas → Data handling & manipulation
+
+2.numpy → Mathematical operations
+
+3.scikit-learn → CountVectorizer for Bag of Words, similarity computation
+
+4.pickle → Save/load preprocessed data
+
+5.streamlit → Web app interface
+
+
+Data:
+Movies dataset (movies.csv) containing title, genres, overview, etc.
+
+Precomputed similarity matrix (similarity.pkl)
+
+
+Optional APIs:
+OMDb API → Movie posters & metadata
+
+
+Workflow / Working (Bag of Words Version)
+
+1.Data Collection:
+Collect movie dataset (titles, genres, overview).
+
+
+2.Data Preprocessing:
+Clean missing data.
+
+3.FEATURE ENGINEERING
+Combine features (e.g., genres + overview + keywords) into single text column.
+
+Feature Extraction (Bag of Words):
+
+4.NLP
+Convert combined text into numerical vectors using CountVectorizer.
+
+Each movie represented as a vector of word counts.
+
+Compute Similarity:
+
+Use cosine similarity between BoW vectors of all movies.
+
+Store similarity matrix for fast retrieval.
+
+
+5. Recommendation Logic:
+User selects a movie.
+
+System finds top N most similar movies using similarity matrix.
+
+Fetch movie posters using API (OMDb).
+
+
+6. Web Interface (Streamlit):
+Simple dropdown for movie selection.
+Display recommended movies with posters and titles.
+
+
+[User Selects Movie] 
+        ↓
+[Bag of Words Vectorization] 
+        ↓
+[Compute Cosine Similarity] 
+        ↓
+[Get Top N Similar Movies] 
+        ↓
+[Fetch Movie Posters] 
+        ↓
+[Display Recommendations on Web App]
+
+
+
+MATHEMATICAL INTUTION FOR COSINE SIMILARITY:
+    cos(theta) = (vector1.vector2)/(magof(vector1)(vector2))
